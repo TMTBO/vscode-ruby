@@ -11,7 +11,7 @@
 		"cz-conventional-changelog": "^3.2.0",
 		"husky": "^4.2.5",
 		"lerna": "^3.16.4",
-		"semantic-release": "^17.0.8",
+		"semantic-release": "^19.0.3",
 		"semantic-release-vsce": "^3.0.1",
 		"vsce": "^1.76.0"
 	},
